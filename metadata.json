@@ -1,0 +1,5 @@
+{
+  "name": "React Super Mario Clone",
+  "description": "A classic platformer clone featuring physics, enemies, and custom background music support.",
+  "requestFramePermissions": []
+}
